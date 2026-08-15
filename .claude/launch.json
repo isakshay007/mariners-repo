@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "joe-mariners-home-stay",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8123", "--directory", "/Users/akshay/Desktop/joe-mariners-home-stay"],
+      "port": 8123
+    }
+  ]
+}
